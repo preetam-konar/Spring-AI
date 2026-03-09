@@ -1,0 +1,1 @@
+This is repository contains tutorial projects for Spring AI
